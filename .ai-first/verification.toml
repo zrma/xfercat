@@ -1,0 +1,7 @@
+schema_version = 1
+
+[[checks]]
+id = "native-check"
+argv = ["scripts/check.sh"]
+coverage = ["공개 경계·Rust 테스트·빌드·UI 스냅샷. 실제 원격 전송 제외"]
+timeout_seconds = 1800
